@@ -3,13 +3,67 @@
 		"name": "afas_mcp_server",
 		"description": "MCP server that exposes AFAS Profit GetConnectors, UpdateConnectors and metainfo to AI agents. Read-only by default.",
 		"url": "https://github.com/schubergphilis/afas_mcp_server",
-		"pushedAt": "2026-12-07T05:22:16Z"
+		"pushedAt": "2026-12-14T05:22:03Z"
 	},
 	{
 		"name": "mdd",
 		"description": "MDD Does Docs - bi-directional sync from markdown to confluence and sharepoint",
 		"url": "https://github.com/schubergphilis/mdd",
-		"pushedAt": "2026-12-07T02:52:26Z"
+		"pushedAt": "2026-12-14T02:58:36Z"
+	},
+	{
+		"name": "claude-docker",
+		"description": "Hardened Docker container for running Claude Code",
+		"url": "https://github.com/schubergphilis/claude-docker",
+		"pushedAt": "2026-12-14T02:54:45Z"
+	},
+	{
+		"name": "mcvs-dotnet-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) .NET Action. Create .NET code without high and critical vulnerabilities.",
+		"url": "https://github.com/schubergphilis/mcvs-dotnet-action",
+		"pushedAt": "2026-12-12T21:43:29Z"
+	},
+	{
+		"name": "graphql-linter",
+		"description": "Lint and enforce GraphQL schemas with federation support.",
+		"url": "https://github.com/schubergphilis/graphql-linter",
+		"pushedAt": "2026-12-10T06:56:25Z"
+	},
+	{
+		"name": "mcvs-golang-project-root",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Project Root contains a Golang snippet that determines the root of a project.",
+		"url": "https://github.com/schubergphilis/mcvs-golang-project-root",
+		"pushedAt": "2026-12-10T06:56:16Z"
+	},
+	{
+		"name": "mcvs-golang-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities.",
+		"url": "https://github.com/schubergphilis/mcvs-golang-action",
+		"pushedAt": "2026-12-09T10:30:05Z"
+	},
+	{
+		"name": "mcvs-integrationtest-services",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Integrationtest Services provides Docker images that can be used for component, integration and end-to-end (E2E) testing.",
+		"url": "https://github.com/schubergphilis/mcvs-integrationtest-services",
+		"pushedAt": "2026-12-09T06:56:01Z"
+	},
+	{
+		"name": "mcvs-rust-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Rust Action. Create Rust code without high and critical vulnerabilities.",
+		"url": "https://github.com/schubergphilis/mcvs-rust-action",
+		"pushedAt": "2026-12-08T12:06:16Z"
+	},
+	{
+		"name": "inat",
+		"description": "CLI kit manager for AI prompts and rules: install, deliver and update shared skills and rules across projects via git.",
+		"url": "https://github.com/schubergphilis/inat",
+		"pushedAt": "2026-12-07T23:16:10Z"
+	},
+	{
+		"name": "mcvs-general-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) General Action. From linting to scanning.",
+		"url": "https://github.com/schubergphilis/mcvs-general-action",
+		"pushedAt": "2026-12-07T20:43:55Z"
 	},
 	{
 		"name": "mcvs-node-action",
@@ -24,64 +78,16 @@
 		"pushedAt": "2026-12-04T20:52:40Z"
 	},
 	{
-		"name": "mcvs-golang-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities.",
-		"url": "https://github.com/schubergphilis/mcvs-golang-action",
-		"pushedAt": "2026-12-04T20:02:35Z"
-	},
-	{
 		"name": "lastpasslib",
 		"description": "Library interacting with lastpass.",
 		"url": "https://github.com/schubergphilis/lastpasslib",
 		"pushedAt": "2026-12-03T12:43:56Z"
 	},
 	{
-		"name": "claude-docker",
-		"description": "Hardened Docker container for running Claude Code",
-		"url": "https://github.com/schubergphilis/claude-docker",
-		"pushedAt": "2026-12-02T15:16:07Z"
-	},
-	{
 		"name": "mcvs-python-action",
 		"description": "Mission Critical Vulnerability Scanner (MCVS) Python Action. Create Python code without high and critical vulnerabilities.",
 		"url": "https://github.com/schubergphilis/mcvs-python-action",
 		"pushedAt": "2026-12-02T13:54:20Z"
-	},
-	{
-		"name": "mcvs-rust-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Rust Action. Create Rust code without high and critical vulnerabilities.",
-		"url": "https://github.com/schubergphilis/mcvs-rust-action",
-		"pushedAt": "2026-12-01T22:57:13Z"
-	},
-	{
-		"name": "graphql-linter",
-		"description": "Lint and enforce GraphQL schemas with federation support.",
-		"url": "https://github.com/schubergphilis/graphql-linter",
-		"pushedAt": "2026-12-01T07:02:36Z"
-	},
-	{
-		"name": "mcvs-golang-project-root",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Project Root contains a Golang snippet that determines the root of a project.",
-		"url": "https://github.com/schubergphilis/mcvs-golang-project-root",
-		"pushedAt": "2026-12-01T07:02:27Z"
-	},
-	{
-		"name": "mcvs-general-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) General Action. From linting to scanning.",
-		"url": "https://github.com/schubergphilis/mcvs-general-action",
-		"pushedAt": "2026-11-30T20:45:53Z"
-	},
-	{
-		"name": "mcvs-dotnet-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) .NET Action. Create .NET code without high and critical vulnerabilities.",
-		"url": "https://github.com/schubergphilis/mcvs-dotnet-action",
-		"pushedAt": "2026-11-28T21:44:55Z"
-	},
-	{
-		"name": "inat",
-		"description": "CLI kit manager for AI prompts and rules: install, deliver and update shared skills and rules across projects via git.",
-		"url": "https://github.com/schubergphilis/inat",
-		"pushedAt": "2026-11-27T08:01:04Z"
 	},
 	{
 		"name": "sqe",
@@ -100,12 +106,6 @@
 		"description": "Testing AI harnesses en agentic runtimes",
 		"url": "https://github.com/schubergphilis/ai-harness-test",
 		"pushedAt": "2026-11-16T16:16:26Z"
-	},
-	{
-		"name": "mcvs-integrationtest-services",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Integrationtest Services provides Docker images that can be used for component, integration and end-to-end (E2E) testing.",
-		"url": "https://github.com/schubergphilis/mcvs-integrationtest-services",
-		"pushedAt": "2026-11-11T06:46:01Z"
 	},
 	{
 		"name": "paleofuturistic_python",
