@@ -3,25 +3,43 @@
 		"name": "afas_mcp_server",
 		"description": "MCP server that exposes AFAS Profit GetConnectors, UpdateConnectors and metainfo to AI agents. Read-only by default.",
 		"url": "https://github.com/schubergphilis/afas_mcp_server",
-		"pushedAt": "2026-12-14T05:22:03Z"
+		"pushedAt": "2026-12-21T05:22:41Z"
 	},
 	{
 		"name": "mdd",
 		"description": "MDD Does Docs - bi-directional sync from markdown to confluence and sharepoint",
 		"url": "https://github.com/schubergphilis/mdd",
-		"pushedAt": "2026-12-14T02:58:36Z"
-	},
-	{
-		"name": "claude-docker",
-		"description": "Hardened Docker container for running Claude Code",
-		"url": "https://github.com/schubergphilis/claude-docker",
-		"pushedAt": "2026-12-14T02:54:45Z"
+		"pushedAt": "2026-12-21T02:52:16Z"
 	},
 	{
 		"name": "mcvs-dotnet-action",
 		"description": "Mission Critical Vulnerability Scanner (MCVS) .NET Action. Create .NET code without high and critical vulnerabilities.",
 		"url": "https://github.com/schubergphilis/mcvs-dotnet-action",
-		"pushedAt": "2026-12-12T21:43:29Z"
+		"pushedAt": "2026-12-19T21:43:57Z"
+	},
+	{
+		"name": "claude-docker",
+		"description": "Hardened Docker container for running Claude Code",
+		"url": "https://github.com/schubergphilis/claude-docker",
+		"pushedAt": "2026-12-18T11:01:32Z"
+	},
+	{
+		"name": "ai-harness-test",
+		"description": "Testing AI harnesses en agentic runtimes",
+		"url": "https://github.com/schubergphilis/ai-harness-test",
+		"pushedAt": "2026-12-14T16:17:41Z"
+	},
+	{
+		"name": "mcvs-golang-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities.",
+		"url": "https://github.com/schubergphilis/mcvs-golang-action",
+		"pushedAt": "2026-12-14T07:41:28Z"
+	},
+	{
+		"name": "mcvs-rust-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Rust Action. Create Rust code without high and critical vulnerabilities.",
+		"url": "https://github.com/schubergphilis/mcvs-rust-action",
+		"pushedAt": "2026-12-14T05:48:42Z"
 	},
 	{
 		"name": "graphql-linter",
@@ -36,22 +54,10 @@
 		"pushedAt": "2026-12-10T06:56:16Z"
 	},
 	{
-		"name": "mcvs-golang-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities.",
-		"url": "https://github.com/schubergphilis/mcvs-golang-action",
-		"pushedAt": "2026-12-09T10:30:05Z"
-	},
-	{
 		"name": "mcvs-integrationtest-services",
 		"description": "Mission Critical Vulnerability Scanner (MCVS) Integrationtest Services provides Docker images that can be used for component, integration and end-to-end (E2E) testing.",
 		"url": "https://github.com/schubergphilis/mcvs-integrationtest-services",
 		"pushedAt": "2026-12-09T06:56:01Z"
-	},
-	{
-		"name": "mcvs-rust-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Rust Action. Create Rust code without high and critical vulnerabilities.",
-		"url": "https://github.com/schubergphilis/mcvs-rust-action",
-		"pushedAt": "2026-12-08T12:06:16Z"
 	},
 	{
 		"name": "inat",
@@ -100,12 +106,6 @@
 		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action Taskfile REMOTE_URL_REF updater. Action that updates the REMOTE_URL_REF in a Taskfile through Pull Requests to prevent that one will forget to update the MCVS-golang-action in a Taskfile once that one has been updated using Dependabot.",
 		"url": "https://github.com/schubergphilis/mcvs-golang-action-taskfile-remote-url-ref-updater",
 		"pushedAt": "2026-11-21T08:52:21Z"
-	},
-	{
-		"name": "ai-harness-test",
-		"description": "Testing AI harnesses en agentic runtimes",
-		"url": "https://github.com/schubergphilis/ai-harness-test",
-		"pushedAt": "2026-11-16T16:16:26Z"
 	},
 	{
 		"name": "paleofuturistic_python",
