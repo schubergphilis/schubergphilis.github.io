@@ -3,13 +3,67 @@
 		"name": "afas_mcp_server",
 		"description": "MCP server that exposes AFAS Profit GetConnectors, UpdateConnectors and metainfo to AI agents. Read-only by default.",
 		"url": "https://github.com/schubergphilis/afas_mcp_server",
-		"pushedAt": "2026-12-21T05:22:41Z"
+		"pushedAt": "2026-12-28T05:20:57Z"
 	},
 	{
 		"name": "mdd",
 		"description": "MDD Does Docs - bi-directional sync from markdown to confluence and sharepoint",
 		"url": "https://github.com/schubergphilis/mdd",
-		"pushedAt": "2026-12-21T02:52:16Z"
+		"pushedAt": "2026-12-28T02:51:40Z"
+	},
+	{
+		"name": "claude-docker",
+		"description": "Hardened Docker container for running Claude Code",
+		"url": "https://github.com/schubergphilis/claude-docker",
+		"pushedAt": "2026-12-26T11:17:51Z"
+	},
+	{
+		"name": "sqe",
+		"description": "Sovereign Query Engine",
+		"url": "https://github.com/schubergphilis/sqe",
+		"pushedAt": "2026-12-26T09:14:07Z"
+	},
+	{
+		"name": "zeppelin",
+		"description": "Scan code repositories for sensitive data and classify AI-readiness using Traffic Light Protocol",
+		"url": "https://github.com/schubergphilis/zeppelin",
+		"pushedAt": "2026-12-24T10:46:42Z"
+	},
+	{
+		"name": "graphql-linter",
+		"description": "Lint and enforce GraphQL schemas with federation support.",
+		"url": "https://github.com/schubergphilis/graphql-linter",
+		"pushedAt": "2026-12-22T06:47:07Z"
+	},
+	{
+		"name": "mcvs-golang-project-root",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Project Root contains a Golang snippet that determines the root of a project.",
+		"url": "https://github.com/schubergphilis/mcvs-golang-project-root",
+		"pushedAt": "2026-12-22T06:47:05Z"
+	},
+	{
+		"name": "inat",
+		"description": "CLI kit manager for AI prompts and rules: install, deliver and update shared skills and rules across projects via git.",
+		"url": "https://github.com/schubergphilis/inat",
+		"pushedAt": "2026-12-21T23:16:08Z"
+	},
+	{
+		"name": "mcvs-golang-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities.",
+		"url": "https://github.com/schubergphilis/mcvs-golang-action",
+		"pushedAt": "2026-12-21T18:54:58Z"
+	},
+	{
+		"name": "ai-harness-test",
+		"description": "Testing AI harnesses en agentic runtimes",
+		"url": "https://github.com/schubergphilis/ai-harness-test",
+		"pushedAt": "2026-12-21T16:15:44Z"
+	},
+	{
+		"name": "mcvs-rust-action",
+		"description": "Mission Critical Vulnerability Scanner (MCVS) Rust Action. Create Rust code without high and critical vulnerabilities.",
+		"url": "https://github.com/schubergphilis/mcvs-rust-action",
+		"pushedAt": "2026-12-21T05:44:04Z"
 	},
 	{
 		"name": "mcvs-dotnet-action",
@@ -18,52 +72,10 @@
 		"pushedAt": "2026-12-19T21:43:57Z"
 	},
 	{
-		"name": "claude-docker",
-		"description": "Hardened Docker container for running Claude Code",
-		"url": "https://github.com/schubergphilis/claude-docker",
-		"pushedAt": "2026-12-18T11:01:32Z"
-	},
-	{
-		"name": "ai-harness-test",
-		"description": "Testing AI harnesses en agentic runtimes",
-		"url": "https://github.com/schubergphilis/ai-harness-test",
-		"pushedAt": "2026-12-14T16:17:41Z"
-	},
-	{
-		"name": "mcvs-golang-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities.",
-		"url": "https://github.com/schubergphilis/mcvs-golang-action",
-		"pushedAt": "2026-12-14T07:41:28Z"
-	},
-	{
-		"name": "mcvs-rust-action",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Rust Action. Create Rust code without high and critical vulnerabilities.",
-		"url": "https://github.com/schubergphilis/mcvs-rust-action",
-		"pushedAt": "2026-12-14T05:48:42Z"
-	},
-	{
-		"name": "graphql-linter",
-		"description": "Lint and enforce GraphQL schemas with federation support.",
-		"url": "https://github.com/schubergphilis/graphql-linter",
-		"pushedAt": "2026-12-10T06:56:25Z"
-	},
-	{
-		"name": "mcvs-golang-project-root",
-		"description": "Mission Critical Vulnerability Scanner (MCVS) Golang Project Root contains a Golang snippet that determines the root of a project.",
-		"url": "https://github.com/schubergphilis/mcvs-golang-project-root",
-		"pushedAt": "2026-12-10T06:56:16Z"
-	},
-	{
 		"name": "mcvs-integrationtest-services",
 		"description": "Mission Critical Vulnerability Scanner (MCVS) Integrationtest Services provides Docker images that can be used for component, integration and end-to-end (E2E) testing.",
 		"url": "https://github.com/schubergphilis/mcvs-integrationtest-services",
 		"pushedAt": "2026-12-09T06:56:01Z"
-	},
-	{
-		"name": "inat",
-		"description": "CLI kit manager for AI prompts and rules: install, deliver and update shared skills and rules across projects via git.",
-		"url": "https://github.com/schubergphilis/inat",
-		"pushedAt": "2026-12-07T23:16:10Z"
 	},
 	{
 		"name": "mcvs-general-action",
@@ -94,12 +106,6 @@
 		"description": "Mission Critical Vulnerability Scanner (MCVS) Python Action. Create Python code without high and critical vulnerabilities.",
 		"url": "https://github.com/schubergphilis/mcvs-python-action",
 		"pushedAt": "2026-12-02T13:54:20Z"
-	},
-	{
-		"name": "sqe",
-		"description": "Sovereign Query Engine",
-		"url": "https://github.com/schubergphilis/sqe",
-		"pushedAt": "2026-11-26T10:56:17Z"
 	},
 	{
 		"name": "mcvs-golang-action-taskfile-remote-url-ref-updater",
